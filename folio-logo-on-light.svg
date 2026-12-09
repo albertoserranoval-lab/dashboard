@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 6 214 100" width="642" height="300" role="img" aria-label="fōlio.">
+  <g fill="none" stroke="#252525" stroke-width="8">
+    <path d="M16 100V31C16 21 23.5 16 34 16"/><path d="M4 50H31"/>
+    <circle cx="66" cy="73" r="23"/>
+    <path d="M106 12V100"/><path d="M124 46V100"/>
+    <circle cx="165" cy="73" r="23"/>
+  </g>
+  <path fill="#B9798F" d="M50 29h32v7.5H50z"/>
+  <circle cx="124" cy="31" r="5.5" fill="#252525"/>
+  <circle cx="204" cy="94" r="6" fill="#B9798F"/>
+</svg>

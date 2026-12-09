@@ -1,0 +1,5 @@
+# Nota: los buscadores solo leen robots.txt en la raíz del dominio (usuario.github.io/robots.txt).
+User-agent: *
+Allow: /
+
+Sitemap: https://USUARIO.github.io/folio/sitemap.xml
